@@ -150,7 +150,7 @@ public class OffsetAlgorithm {
                         // System.out.println("offsetEdge="+offsetEdgeOfPairwise+",
                         // backwardEdge="+backwardEdge);
 
-                        Point point2 = new OffsetUtil().intersection(offsetEdgeOfPairwise, backwardEdge);
+                        Point point2 = OffsetUtil.intersection(offsetEdgeOfPairwise, backwardEdge);
 //                        Point point2 =
 //                                MathUtil.intersectionOfTwoLineSegment(
 //                                        offsetEdgeOfPairwise, backwardEdge);
@@ -161,7 +161,7 @@ public class OffsetAlgorithm {
 
                         // System.out.println("offsetEdge="+offsetEdgeOfPairwise+",
                         // forwardEdge="+forwardEdge);
-                        Point point1 =new OffsetUtil().intersection(offsetEdgeOfPairwise, forwardEdge);
+                        Point point1 = OffsetUtil.intersection(offsetEdgeOfPairwise, forwardEdge);
                         //                            System.out.println(point1);
                         if (point1 != null) {
                             forwardEdge.setStartPoint(point1);
@@ -171,7 +171,7 @@ public class OffsetAlgorithm {
                     // 计算backward 和forward的交点
 //                    System.out.println(
 //                            "backwardEdge=" + backwardEdge + ",forwardEdge=" + forwardEdge);
-                    Point point =new OffsetUtil().intersection(backwardEdge, forwardEdge);
+                    Point point = OffsetUtil.intersection(backwardEdge, forwardEdge);
                     Point preForwardStartPoint = forwardEdge.getStartPoint();
                     if (point != null) {
                         backwardEdge.setEndPoint(point);
@@ -359,12 +359,11 @@ public class OffsetAlgorithm {
                 if (Math.abs(i-j) > 1) {
                     LineSegment a =
                             new LineSegment(points.get(j), points.get((j + 1) % points.size()));
-                    OffsetUtil offsetUtil = new OffsetUtil();
-                    Point point =  null;
-                    if (i < j ){
-                        point = offsetUtil.intersection(lineSegment, a);
-                    }else {
-                        point = offsetUtil.intersection(a,lineSegment);
+                    Point point = null;
+                    if (i < j) {
+                        point = OffsetUtil.intersection(lineSegment, a);
+                    } else {
+                        point = OffsetUtil.intersection(a, lineSegment);
                     }
 
                     if (point != null) {

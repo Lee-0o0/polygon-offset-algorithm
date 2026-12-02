@@ -10,25 +10,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="dd15a67d-82fd-4d02-a318-a08889e870a3" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/checkstyle-idea.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/polygon_offset.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/algorithm/OffsetAlgorithm.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/display/DrawingBoard.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/display/MainWindow.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/entity/LineSegment.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/entity/Point.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/entity/PointLink.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/entity/Vector.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/test/Program.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/util/ArithUtil.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/util/MathUtil.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/util/OffsetUtil.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test/com/lee/test/OffsetTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/test/com/lee/util/FileUtil.java" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/lee/entity/PointTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/lee/util/OffsetUtilTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/lee/algorithm/OffsetAlgorithm.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lee/algorithm/OffsetAlgorithm.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/lee/entity/Point.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lee/entity/Point.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/lee/util/OffsetUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/lee/util/OffsetUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/lee/test/OffsetTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/lee/test/OffsetTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -58,6 +46,65 @@
     <commands />
     <urls />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000102080859365" />
+      <entry key="S2" value="1.1006642158873856" />
+      <entry key="S5" value="1.428312436328965" />
+      <entry key="S10" value="1.803026536105806" />
+      <entry key="S30" value="2.413493376560745" />
+      <entry key="S60" value="2.6715984387698786" />
+      <entry key="M2" value="2.825752823289055" />
+      <entry key="M5" value="2.927706983210725" />
+      <entry key="M10" value="2.963404869710279" />
+      <entry key="M15" value="2.975502309819534" />
+      <entry key="M30" value="2.987700372089332" />
+      <entry key="H1" value="2.9938374310149283" />
+      <entry key="H2" value="2.9969155193030357" />
+      <entry key="H4" value="2.9984569596675668" />
+      <entry key="D1" value="2.9997427154231104" />
+      <entry key="W1" value="2.999963242336435" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.010525307491136966" />
+      <entry key="MS500" value="0.4361646499248972" />
+      <entry key="S2" value="1.2256467679241192" />
+      <entry key="S5" value="1.6259579514738112" />
+      <entry key="S10" value="1.7998824899634336" />
+      <entry key="S30" value="1.9301184187140707" />
+      <entry key="S60" value="1.964644358617643" />
+      <entry key="M2" value="1.9822170737018079" />
+      <entry key="M5" value="1.9928614236031783" />
+      <entry key="M10" value="1.9964264623501027" />
+      <entry key="M15" value="1.9976166961194288" />
+      <entry key="M30" value="1.9988078750545466" />
+      <entry key="H1" value="1.9994038192231671" />
+      <entry key="H2" value="1.9997018800289525" />
+      <entry key="H4" value="1.999850932617993" />
+      <entry key="D1" value="1.9999751544089728" />
+      <entry key="W1" value="1.9999964506046926" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.29120512608007637" />
+      <entry key="MS500" value="0.9094114864464327" />
+      <entry key="S2" value="1.9231565389792735" />
+      <entry key="S5" value="2.79709433238405" />
+      <entry key="S10" value="3.438372693603277" />
+      <entry key="S30" value="4.273022781938397" />
+      <entry key="S60" value="4.597881305242102" />
+      <entry key="M2" value="4.7878926463307545" />
+      <entry key="M5" value="4.9123028111756515" />
+      <entry key="M10" value="4.955657650833405" />
+      <entry key="M15" value="4.970327330329825" />
+      <entry key="M30" value="4.9851077640162265" />
+      <entry key="H1" value="4.992539840806717" />
+      <entry key="H2" value="4.996266401827876" />
+      <entry key="H4" value="4.998132320233426" />
+      <entry key="D1" value="4.9996885976340755" />
+      <entry key="W1" value="4.999955510948906" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 2,
   "fromUser": false
@@ -72,7 +119,10 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.OffsetTest.test5Edge.executor": "Run",
+    "JUnit.OffsetTest.testStar.executor": "Run",
     "JUnit.OffsetTest.testTriangle (1).executor": "Run",
+    "JUnit.OffsetTest.testTunnel (1).executor": "Run",
     "Repository.Attach.Annotations": "false",
     "Repository.Attach.JavaDocs": "false",
     "Repository.Attach.Sources": "false",
@@ -105,7 +155,7 @@
       <recent name="F:\project\polygon_offset\src\com\lee\entity" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.OffsetTest.test5Edge">
+  <component name="RunManager" selected="JUnit.OffsetTest.testTriangle (1)">
     <configuration default="true" type="ArquillianJUnit" factoryName="" nameIsGenerated="true">
       <option name="arquillianRunConfiguration">
         <value>
@@ -113,19 +163,6 @@
         </value>
       </option>
       <option name="TEST_OBJECT" value="class" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Program" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.lee.test.Program" />
-      <module name="polygon_offset" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.lee.test.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -141,6 +178,38 @@
       <option name="PACKAGE_NAME" value="com.lee.test" />
       <option name="MAIN_CLASS_NAME" value="com.lee.test.OffsetTest" />
       <option name="METHOD_NAME" value="test5Edge" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OffsetTest.testRectangle" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="polygon-offset-algorithm" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.lee.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.lee.test" />
+      <option name="MAIN_CLASS_NAME" value="com.lee.test.OffsetTest" />
+      <option name="METHOD_NAME" value="testRectangle" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OffsetTest.testStar" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="polygon-offset-algorithm" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.lee.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.lee.test" />
+      <option name="MAIN_CLASS_NAME" value="com.lee.test.OffsetTest" />
+      <option name="METHOD_NAME" value="testStar" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -178,29 +247,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="OffsetTest.testTunnel" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="polygon_offset" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.lee.test.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.lee.test" />
-      <option name="MAIN_CLASS_NAME" value="com.lee.test.OffsetTest" />
-      <option name="METHOD_NAME" value="testTunnel" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.OffsetTest.testTriangle (1)" />
+        <item itemvalue="JUnit.OffsetTest.testRectangle" />
         <item itemvalue="JUnit.OffsetTest.test5Edge" />
         <item itemvalue="JUnit.OffsetTest.testTunnel (1)" />
-        <item itemvalue="JUnit.OffsetTest.testTriangle (1)" />
-        <item itemvalue="JUnit.OffsetTest.testTunnel" />
-        <item itemvalue="Application.Program" />
+        <item itemvalue="JUnit.OffsetTest.testStar" />
       </list>
     </recent_temporary>
   </component>

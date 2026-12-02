@@ -6,17 +6,22 @@ import java.math.RoundingMode;
 import java.util.Objects;
 
 /**
- * 点
+ * 点坐标在构造与 setter 中统一保留 {@link #COORDINATE_SCALE} 位小数，
+ * {@link #equals(Object)} 与 {@link #hashCode()} 基于量化后的坐标，满足集合去重契约。
  */
 public class Point implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    /** 与构造/setter 量化精度一致 */
+    public static final int COORDINATE_SCALE = 6;
+
     double x;
     double y;
 
-    public Point(double x,double y){
-        BigDecimal bigDecimalx = new BigDecimal(x);
-        this.x = bigDecimalx.setScale(6, RoundingMode.HALF_UP).doubleValue();
-        BigDecimal bigDecimaly = new BigDecimal(y);
-        this.y = bigDecimaly.setScale(6, RoundingMode.HALF_UP).doubleValue();
+    public Point(double x, double y) {
+        this.x = quantize(x);
+        this.y = quantize(y);
     }
 
     public double getX() {
@@ -24,8 +29,7 @@ public class Point implements Serializable {
     }
 
     public void setX(double x) {
-        BigDecimal bigDecimalx = new BigDecimal(x);
-        this.x = bigDecimalx.setScale(6, RoundingMode.HALF_UP).doubleValue();
+        this.x = quantize(x);
     }
 
     public double getY() {
@@ -33,18 +37,19 @@ public class Point implements Serializable {
     }
 
     public void setY(double y) {
-        BigDecimal bigDecimaly = new BigDecimal(y);
-        this.y = bigDecimaly.setScale(6, RoundingMode.HALF_UP).doubleValue();
+        this.y = quantize(y);
     }
 
     @Override
     public boolean equals(Object o) {
-        if (this == o) return true;
-        if (o == null || getClass() != o.getClass()) return false;
+        if (this == o) {
+            return true;
+        }
+        if (o == null || getClass() != o.getClass()) {
+            return false;
+        }
         Point point = (Point) o;
-//        return Double.compare(point.x, x) == 0 &&
-//                Double.compare(point.y, y) == 0;
-        return Double.compare(Math.abs(point.x-x) , 1e-5)<0 && Double.compare(Math.abs(point.y-y),1e-5)<0;
+        return Double.compare(point.x, x) == 0 && Double.compare(point.y, y) == 0;
     }
 
     @Override
@@ -54,9 +59,10 @@ public class Point implements Serializable {
 
     @Override
     public String toString() {
-        return "Point{" +
-                "x=" + x +
-                ", y=" + y +
-                '}';
+        return "Point{" + "x=" + x + ", y=" + y + '}';
+    }
+
+    static double quantize(double value) {
+        return BigDecimal.valueOf(value).setScale(COORDINATE_SCALE, RoundingMode.HALF_UP).doubleValue();
     }
 }

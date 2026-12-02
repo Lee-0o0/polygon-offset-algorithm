@@ -17,8 +17,6 @@
         <maven.compiler.source>1.8</maven.compiler.source>
         <maven.compiler.target>1.8</maven.compiler.target>
         <junit.version>4.13.2</junit.version>
-        <!-- 演示用例会打开 Swing 窗口；默认跳过，使用 -Pvisual-tests 运行 -->
-        <skipVisualTests>true</skipVisualTests>
     </properties>
 
     <dependencies>
@@ -46,9 +44,6 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.5.2</version>
-                <configuration>
-                    <skipTests>${skipVisualTests}</skipTests>
-                </configuration>
             </plugin>
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
@@ -66,12 +61,4 @@
         </plugins>
     </build>
 
-    <profiles>
-        <profile>
-            <id>visual-tests</id>
-            <properties>
-                <skipVisualTests>false</skipVisualTests>
-            </properties>
-        </profile>
-    </profiles>
 </project>

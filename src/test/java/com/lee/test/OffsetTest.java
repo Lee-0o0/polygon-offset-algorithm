@@ -4,6 +4,7 @@ import com.lee.algorithm.OffsetAlgorithm;
 import com.lee.display.MainWindow;
 import com.lee.entity.Point;
 import com.lee.util.FileUtil;
+import org.junit.Ignore;
 import org.junit.Test;
 
 import java.io.IOException;
@@ -11,6 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.TimeUnit;
 
+@Ignore("Swing 可视化演示，在 IDE 中单独运行本类")
 public class OffsetTest {
 
     @Test
