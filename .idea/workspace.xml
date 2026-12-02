@@ -5,24 +5,35 @@
       <artifact name="polygon-offset-1.0" />
     </artifacts-to-build>
   </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="dd15a67d-82fd-4d02-a318-a08889e870a3" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/com/lee/test/Program.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/checkstyle-idea.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/polygon_offset/com/lee/algorithm/OffsetAlgorithm.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/polygon_offset/com/lee/algorithm/OffsetAlgorithm.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/test/polygon_offset/com/lee/test/OffsetTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/test/polygon_offset/com/lee/test/OffsetTest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/polygon_offset.iml" beforeDir="false" afterPath="$PROJECT_DIR$/polygon_offset.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/com/lee/algorithm/OffsetAlgorithm.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/lee/algorithm/OffsetAlgorithm.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test/com/lee/test/OffsetTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/test/com/lee/test/OffsetTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/polygon_offset.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/lee/algorithm/OffsetAlgorithm.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/lee/display/DrawingBoard.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/lee/display/MainWindow.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/lee/entity/LineSegment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/lee/entity/Point.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/lee/entity/PointLink.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/lee/entity/Vector.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/lee/test/Program.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/lee/util/ArithUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/lee/util/MathUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/com/lee/util/OffsetUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/com/lee/test/OffsetTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/test/com/lee/util/FileUtil.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
-  </component>
-  <component name="FavoritesManager">
-    <favorites_list name="polygon_offset" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -37,11 +48,20 @@
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
-        <option name="mavenHome" value="D:/360Downloads/Software/maven/apache-maven-3.6.3" />
+        <option name="customMavenHome" value="D:/360Downloads/Software/maven/apache-maven-3.6.3" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
         <option name="userSettingsFile" value="D:\360Downloads\Software\maven\apache-maven-3.6.3\conf\settings.xml" />
       </MavenGeneralSettings>
     </option>
   </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2,
+  "fromUser": false
+}]]></component>
   <component name="ProjectId" id="1pKIq6a0xAnkrOVpIbyg0kIkcLc" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -49,23 +69,32 @@
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">
-    <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
-    <property name="Downloaded.Files.Path.Enabled" value="false" />
-    <property name="Repository.Attach.Annotations" value="false" />
-    <property name="Repository.Attach.JavaDocs" value="false" />
-    <property name="Repository.Attach.Sources" value="false" />
-    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
-    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
-    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
-    <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
-    <property name="project.structure.last.edited" value="Artifacts" />
-    <property name="project.structure.proportion" value="0.15" />
-    <property name="project.structure.side.proportion" value="0.3045977" />
-    <property name="settings.editor.selected.configurable" value="editor.preferences.import" />
-  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.OffsetTest.testTriangle (1).executor": "Run",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/polygon-offset-algorithm",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Problems",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2436751"
+  }
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="com.lee.entity" />
@@ -76,7 +105,18 @@
       <recent name="F:\project\polygon_offset\src\com\lee\entity" />
     </key>
   </component>
-  <component name="RunManager" selected="JUnit.OffsetTest.testTunnel">
+  <component name="RunManager" selected="JUnit.OffsetTest.test5Edge">
+    <configuration default="true" type="ArquillianJUnit" factoryName="" nameIsGenerated="true">
+      <option name="arquillianRunConfiguration">
+        <value>
+          <option name="containerStateName" value="" />
+        </value>
+      </option>
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Program" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.lee.test.Program" />
       <module name="polygon_offset" />
@@ -90,19 +130,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration default="true" type="ArquillianJUnit" factoryName="" nameIsGenerated="true">
-      <option name="arquillianRunConfiguration">
-        <value>
-          <option name="containerStateName" value="" />
-        </value>
-      </option>
-      <option name="TEST_OBJECT" value="class" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="OffsetTest.testRectangle" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="polygon_offset" />
+    <configuration name="OffsetTest.test5Edge" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="polygon-offset-algorithm" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="com.lee.test.*" />
@@ -111,30 +140,14 @@
       </extension>
       <option name="PACKAGE_NAME" value="com.lee.test" />
       <option name="MAIN_CLASS_NAME" value="com.lee.test.OffsetTest" />
-      <option name="METHOD_NAME" value="testRectangle" />
+      <option name="METHOD_NAME" value="test5Edge" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="OffsetTest.testStar" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="polygon_offset" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.lee.test.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.lee.test" />
-      <option name="MAIN_CLASS_NAME" value="com.lee.test.OffsetTest" />
-      <option name="METHOD_NAME" value="testStar" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="OffsetTest.testTriangle" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="polygon_offset" />
+    <configuration name="OffsetTest.testTriangle (1)" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="polygon-offset-algorithm" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="com.lee.test.*" />
@@ -144,6 +157,22 @@
       <option name="PACKAGE_NAME" value="com.lee.test" />
       <option name="MAIN_CLASS_NAME" value="com.lee.test.OffsetTest" />
       <option name="METHOD_NAME" value="testTriangle" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OffsetTest.testTunnel (1)" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="polygon-offset-algorithm" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.lee.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.lee.test" />
+      <option name="MAIN_CLASS_NAME" value="com.lee.test.OffsetTest" />
+      <option name="METHOD_NAME" value="testTunnel" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -167,13 +196,21 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.OffsetTest.test5Edge" />
+        <item itemvalue="JUnit.OffsetTest.testTunnel (1)" />
+        <item itemvalue="JUnit.OffsetTest.testTriangle (1)" />
         <item itemvalue="JUnit.OffsetTest.testTunnel" />
         <item itemvalue="Application.Program" />
-        <item itemvalue="JUnit.OffsetTest.testRectangle" />
-        <item itemvalue="JUnit.OffsetTest.testTriangle" />
-        <item itemvalue="JUnit.OffsetTest.testStar" />
       </list>
     </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="SvnConfiguration">
